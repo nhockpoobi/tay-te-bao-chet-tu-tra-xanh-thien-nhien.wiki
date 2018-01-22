@@ -1,4 +1,4 @@
-# CÔNG THỨC <a href="https://nltbeauty.com/tay-te-bao-chet-tu-tra-xanh-thien-nhien/">TẨY TẾ BÀO CHẾT TỪ TRÀ XANH THIÊN NHIÊN</a>
+# 【CHUẨN 100%】CÔNG THỨC <a href="https://nltbeauty.com/tay-te-bao-chet-tu-tra-xanh-thien-nhien/">TẨY TẾ BÀO CHẾT TỪ TRÀ XANH THIÊN NHIÊN</a>
 
 <img width="638" height="398" src="https://i1.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay_te_bao_chet_tu_tra_xanh_thien_nhien-2.png?fit=638%2C398&amp;ssl=1" data-src="https://i1.wp.com/nltbeauty.com/wp-content/uploads/2018/01/tay_te_bao_chet_tu_tra_xanh_thien_nhien-2.png">
 
