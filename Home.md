@@ -21,7 +21,7 @@ Trộn đều nguyên liệu lại với nhau, có thể cho thêm một chút
 
  
 
-### Xem Đầy Đủ: CÔNG THỨC <a style="color: #ed1c24;" href="https://nltbeauty.com/tay-te-bao-chet-tu-tra-xanh-thien-nhien/">TẨY TẾ BÀO CHẾT TỪ TRÀ XANH THIÊN NHIÊN</a> 
+### XEM ĐẦY ĐỦ: CÔNG THỨC <a style="color: #ed1c24;" href="https://nltbeauty.com/tay-te-bao-chet-tu-tra-xanh-thien-nhien/">TẨY TẾ BÀO CHẾT TỪ TRÀ XANH THIÊN NHIÊN</a> 
 
 ## 2. Với bã trà xanh
 Nếu uống trà xanh sẽ tốt cho sức khỏe thì bạn còn có thể nhận được gấp đôi lợi ích từ loại nguyên liệu tự nhiên này bằng việc “tái sử dụng” túi trà lọc hoặc bã trà để làm mặt nạ tẩy tế bào chết ngay tại nhà.
